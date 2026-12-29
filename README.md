@@ -1,3 +1,25 @@
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [gurugio/lowlevelprogramming-university](https://github.com/gurugio/lowlevelprogramming-university), a guide to becoming a low-level programmer written by the GitHub user gurugio (168 of 203 commits). The fork stops at the upstream commit of 2021-09-25 and adds nothing of its own apart from this section. Please respect the author's first notice below: share the link to the original page instead of copying its contents.
+
+It is not a plain list of links but a study path in one page, written in the first person: the author explains what to study and in which order, and recommends books, courses and projects for each step (about 90 links in all). The page is organized as follows:
+
+- **What is it?** and **What is the low-level?**: scope of the guide, from hardware components up to the Linux kernel.
+- **Theory**: computer architecture and operating systems, with the textbooks the author suggests.
+- **Languages**: Assembly, C and Rust.
+- **Applications**: hardware and firmware, Linux kernel and device drivers (with references), other applications.
+- **Future of low-level programming**.
+- **How to start?**: a step-by-step plan for beginners.
+- **Translation** and **Who am I?**.
+
+The repository also contains the translations of the page received by the author, one file per language: `README_cn.md` (Simplified Chinese), `README_tw.md` (Traditional Chinese), `README_cz.md` (Czech), `README_fa.md` (Persian), `README_it.md` (Italian), `README_pt.md` (Brazilian Portuguese), `README_ru.md` (Russian) and `README_tr.md` (Turkish). They are upstream content and are untouched; they differ in size from the English page and may not follow its latest changes. The full Italian translation of the guide is therefore [README_it.md](README_it.md), while `README.it.md` (the file linked at the top) holds only this section in Italian.
+
+The other files are `LICENSE` (GNU General Public License, version 3) and `_config.yml`.
+
+---
+
 NOTICE1: Please do not copy the contents of this page to your blog. You can share this page but please share with the original link. That is how we compliment the authors of good document and open source project.
 
 NOTICE2: Please notice that low-level programming is out of trend and currently there are not many companies hiring low-level developer. It is getting harder for me to find a job.
