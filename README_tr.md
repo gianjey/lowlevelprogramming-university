@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 64 links tested in this file: 52 valid, 0 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 12 not verifiable automatically.
+
 UYARI: Lütfen aşağı seviyeli programlamanın popüler olmadığını ve şu anda aşağı seviyeli kod yazan programcıları işe alan çok fazla şirket olmadığını unutmayın. İş bulmam gittikçe zorlaşıyor.
 Henüz profesyonel bir kariyere başlamadıysanız, diğer alanları da dikkatlice değerlendirmenizi tavsiye ederim.
 

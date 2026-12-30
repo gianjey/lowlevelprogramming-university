@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 66 links tested in this file: 54 valid, 0 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 12 not verifiable automatically.
+
 RNOTICE:  
 Please notice that low-level programming is out of trend and currently  
 there are not many companies hiring low-level developer.  
@@ -27,7 +29,7 @@ __提醒__：
 * [翻譯版本](#Translation)
 * [我是誰?](#who-am-i)
 
-# 底層程式開發的世界
+# <a name="Low-Level-Programming-University"></a>底層程式開發的世界
 
 ## <a name="What-is-it"></a>這篇文章在講什麼?
 

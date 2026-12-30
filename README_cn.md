@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 41 links tested in this file: 33 valid, 0 moved and replaced with the new address, 1 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 7 not verifiable automatically.
+
 * [Low-Level Programming University](#Low-Level-Programming-University)
   * [这是?](#What-is-it)
   * [什么是底层](#What-Is-the-Low-Level)
@@ -82,7 +84,7 @@
 * [并行编程困难吗，如果是的，你能做点什么?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
   * 用C语言实现同步
   * 大型C程序设计必备 (特别是Linux内核编程)
-* [C语言编程的挑战?](https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md)
+* [C语言编程的挑战?](https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170615221410/https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md))_
   * 开始为[The Eudyptula Challenge](http://eudyptula-challenge.org/) 制作计划
   * 当前只有一个想法
   * 如果你完成了本文的所有小项目，那么你已经可以开始做大的项目了

@@ -18,6 +18,10 @@ The repository also contains the translations of the page received by the author
 
 The other files are `LICENSE` (GNU General Public License, version 3) and `_config.yml`.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 126 distinct addresses, of which 94 answered correctly, 2 no longer answered (page not found or domain that no longer exists, tested twice) and 30 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 1 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 1 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (1 of 1). Nothing was removed and the other links were left as they are.
+
 ---
 
 NOTICE1: Please do not copy the contents of this page to your blog. You can share this page but please share with the original link. That is how we compliment the authors of good document and open source project.

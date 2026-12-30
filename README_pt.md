@@ -1,5 +1,7 @@
 # Universidade de Programação de Baixo-Nível
 
+> **Link check, 30 December 2026:** 47 links tested in this file: 37 valid, 0 moved and replaced with the new address, 1 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 9 not verifiable automatically.
+
 * [O que é esse repositório?](#What-is-it)
 * [O que é programação de "baixo-nível?"](#What-Is-the-Low-Level)
 *  [A Teoria](#Theory)
@@ -100,7 +102,7 @@ Não há atalho. Basta ler os livros e resolver todos os exercícios (Muita prá
 * `EN` [A Programação paralela é difícil e, nesse caso, o que você pode fazer?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
   * Implementação de sincronização paralela com linguagem C
   * Essencial para programação em C em larga escala (especialmente para programação de kernel)
-* `EN` [Desafio de programação C?](https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md)
+* `EN` [Desafio de programação C?](https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20170615221410/https://github.com/gurugio/lowlevelprogramming-university/blob/master/c-language-challenge.md))_
   * Plano de estudos similar ao `EN` [O desafio de Eudyptula](http://eudyptula-challenge.org/)
   * Apenas uma ideia no momento...
   * Se você conseguir fazer todos os pequenos desafios dessa página, provavelmente você estará apto para começar projetos maiores. 

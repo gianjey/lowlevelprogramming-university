@@ -20,4 +20,8 @@ Il repository contiene anche le traduzioni della pagina ricevute dall'autore, un
 
 Gli altri file sono `LICENSE` (GNU General Public License, versione 3) e `_config.yml`.
 
+### Verifica dei link
+
+Tutti i link nei file Markdown di questo repository sono stati provati automaticamente il 30 dicembre 2026: 126 indirizzi distinti, di cui 94 hanno risposto correttamente, 2 non rispondevano più (pagina non trovata o dominio che non esiste più, provati due volte) e 30 non sono verificabili in automatico (il sito rifiuta le richieste automatiche, chiede un accesso o non ha risposto). Per 1 dei link che non rispondevano è stato trovato il nuovo indirizzo della stessa risorsa, verificato e messo al posto del vecchio, con la nota «link updated on 30 December 2026». Gli altri 1 sono segnalati nel testo, subito dopo il link, come non più validi, con la data e, dove esiste, un link alla copia conservata da Internet Archive (1 su 1). Non è stato tolto nulla e gli altri link sono rimasti come erano.
+
 Il README originale, in inglese, è in [README.md](README.md) subito dopo questa sezione; qui non è tradotto.

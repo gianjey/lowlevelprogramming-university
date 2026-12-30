@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 73 links tested in this file: 54 valid, 1 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 18 not verifiable automatically.
+
 * [Университет Низкоуровневого Программирования](#Low-Level-Programming-University)
   * [Что это такое?](#What-is-it)
   * [Что значит "низкоуровневый"?](#What-Is-the-Low-Level)
@@ -16,7 +18,7 @@
 * [Перевод](#Translation)
 * [Кто я такой?](#who-am-i)
 
-# Университет Низкоуровневого Программирования
+# <a name="Low-Level-Programming-University"></a>Университет Низкоуровневого Программирования
 
 ## <a name="What-is-it"></a>Что это такое?
 
@@ -62,7 +64,7 @@
   * Operating Systems: Internals and Design Principles by William Stallings 
   * [Операционные системы](https://www.ozon.ru/context/detail/id/1150703/)
 * Рекомендуемые курсы
-   * [CS401: Operating Systems](https://learn.saylor.org/mod/page/view.php?id=921)
+   * [CS401: Operating Systems](https://learn.saylor.org/course/view.php?id=94) _(link updated on 30 December 2026)_
 
 Список хороших книг бесконечен. Не хочу сказать, что нужно перемолоть множество книг: достаточно и одной, но прочитанной внимательно. Когда бы ты не учил теорию, попробуй свои силы в ее реализации. **Одна практическая реализация лучше, нежели знание сотни теорий**
 

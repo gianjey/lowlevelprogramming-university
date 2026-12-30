@@ -1,4 +1,6 @@
 # PROSBA O POMOC!
+
+> **Link check, 30 December 2026:** 57 links tested in this file: 45 valid, 1 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 11 not verifiable automatically.
 Prosím informujte mě (ticketem nebo pomocí pull) jestli víte o nějakých dobrých odkazech na :
 * **Programování Hardwaru firmwaru**
 * **Qemu/KVM hypervisor**
@@ -22,7 +24,7 @@ Prosím informujte mě (ticketem nebo pomocí pull) jestli víte o nějakých do
 * [Překlad](#Translation)
 * [Kdo jsem?](#who-am-i)
 
-# Univerzita nízkoúrovňového programování
+# <a name="Low-Level-Programming-University"></a>Univerzita nízkoúrovňového programování
 
 ## <a name="What-is-it"></a>Co to je?
 
@@ -61,7 +63,7 @@ Nechte mě představit vám pár knih, které jsem přečetl. Běžně se použ�
   * The Design of the UNIX Operating System
   * Operating Systems: Internals and Design Principles by William Stallings
 * Doporučené kurzy
-   * [CS401: Operating Systems from saylor.org](https://learn.saylor.org/mod/page/view.php?id=921)
+   * [CS401: Operating Systems from saylor.org](https://learn.saylor.org/course/view.php?id=94) _(link updated on 30 December 2026)_
 
 Existuje nepřeberné množství dobrých knih. Nechci tím říci, že by jste měli přečíst hodně knih. Hlavně přečtěte jednu důkaldně. Kdykoli se naučíte teorii, simultánně implementujte její kód. **Implementování jedné věci je lepší než znát jedno sto teorií.**
 

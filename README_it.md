@@ -1,3 +1,5 @@
+> **Link check, 30 December 2026:** 41 links tested in this file: 34 valid, 0 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 7 not verifiable automatically.
+
 * [Universit&agrave; della programmazione a basso livello](#Low-Level-Programming-University)
   * [Che cos'&egrave;](#What-is-it)
   * [Che cos'&egrave; il basso livello](#What-Is-the-Low-Level)
